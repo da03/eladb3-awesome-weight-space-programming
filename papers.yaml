@@ -77,7 +77,7 @@ categories:
     description: Overviews of one or more of these areas.
 
 # Date of the last citation-count refresh (scripts/refresh_metadata.py).
-citations_updated: '2026-11-29'
+citations_updated: '2026-11-30'
 
 papers:
   - title: Learning to Interpret Weight Differences in Language Models
@@ -451,7 +451,7 @@ papers:
     url: https://arxiv.org/abs/2004.00345
     code: https://github.com/xtinkt/editable
     category: model-editing
-    citations: 240
+    citations: 241
     note: 'Early formulation of model editing: meta-trains a network so that targeted errors can later be fixed with a few gradient steps without breaking other behaviour.'
   - title: Rewriting a Deep Generative Model
     authors: David Bau et al.
@@ -471,7 +471,7 @@ papers:
     url: https://arxiv.org/abs/2104.08164
     code: https://github.com/nicola-decao/KnowledgeEditor
     category: model-editing
-    citations: 800
+    citations: 801
     note: Learns a hypernetwork that predicts a constrained weight update to change one fact while preserving the rest of the model (KnowledgeEditor).
   - title: Knowledge Neurons in Pretrained Transformers
     authors: Damai Dai et al.
@@ -491,7 +491,7 @@ papers:
     url: https://arxiv.org/abs/2110.11309
     code: https://github.com/eric-mitchell/mend
     category: model-editing
-    citations: 675
+    citations: 676
     note: Trains small hypernetworks that map a fine-tuning gradient to a low-rank weight edit, making single-fact edits fast on large models (MEND).
   - title: Editing a classifier by rewriting its prediction rules
     authors: Shibani Santurkar et al.
@@ -510,7 +510,7 @@ papers:
     url: https://arxiv.org/abs/2202.05262
     code: https://github.com/kmeng01/rome
     category: model-editing
-    citations: 3885
+    citations: 3888
     note: Locates factual recall in mid-layer MLPs and rewrites a single fact with a closed-form rank-one weight update (ROME), the template for most later locate-then-edit methods.
   - title: Mass-Editing Memory in a Transformer
     authors: Kevin Meng et al.
@@ -1118,7 +1118,7 @@ papers:
     url: https://arxiv.org/abs/2403.13187
     code: https://github.com/SakanaAI/evolutionary-model-merge
     category: task-arithmetic-merging
-    citations: 292
+    citations: 293
     note: Uses evolutionary search over parameter-space and layer-routing merge recipes to build new models automatically.
   - title: Localizing Task Information for Improved Model Merging and Compression
     authors: Ke Wang et al.
@@ -1657,6 +1657,7 @@ papers:
     year: 2022
     date: '2022-09-26'
     url: https://arxiv.org/abs/2209.12892
+    code: https://github.com/wpeebles/G.pt
     category: weight-generation
     citations: 114
     note: Trains a generative model on checkpoints that, given a target loss or return, writes parameters reaching it in one step (G.pt).
@@ -1881,7 +1882,7 @@ papers:
     venue: EMNLP 2021
     url: https://arxiv.org/abs/2012.14913
     category: weight-interpretability
-    citations: 1897
+    citations: 1898
     note: Shows that FFN layers act as key-value memories whose weight rows can be read as input patterns and output distributions, the basis for MLP-targeted editing.
   - title: Transformer Feed-Forward Layers Build Predictions by Promoting Concepts in the Vocabulary Space
     authors: Mor Geva et al.
@@ -1899,7 +1900,7 @@ papers:
     venue: ACL 2023
     url: https://arxiv.org/abs/2209.02535
     category: weight-interpretability
-    citations: 166
+    citations: 167
     note: Projects all transformer parameters into the embedding space so weights can be read directly without running inputs.
   - title: 'Talking Heads: Understanding Inter-layer Communication in Transformer Language Models'
     authors: Jack Merullo et al.
@@ -2121,7 +2122,7 @@ papers:
     url: https://arxiv.org/abs/2305.14795
     code: https://github.com/princeton-nlp/MQuAKE
     category: benchmarks-datasets
-    citations: 429
+    citations: 430
     note: A multi-hop question benchmark showing that weight-edited models often fail to propagate edited facts to their implications (MQuAKE).
   - title: 'Detecting Edit Failures In Large Language Models: An Improved Specificity Benchmark'
     authors: Jason Hoelscher-Obermaier et al.
@@ -2280,12 +2281,13 @@ papers:
     url: https://arxiv.org/abs/2305.13172
     code: https://github.com/zjunlp/EasyEdit
     category: surveys
-    citations: 531
+    citations: 532
     note: Taxonomy and empirical comparison of LLM editing methods, separating parameter-preserving from parameter-modifying approaches.
   - title: A Brief Review of Hypernetworks in Deep Learning
     authors: Vinod Kumar Chauhan et al.
     year: 2023
     date: '2023-06-12'
+    venue: Artificial Intelligence Review 2024
     url: https://arxiv.org/abs/2306.06955
     category: surveys
     citations: 225
@@ -2306,7 +2308,7 @@ papers:
     url: https://arxiv.org/abs/2408.07666
     code: https://github.com/EnnengYang/Awesome-Model-Merging-Methods-Theories-Applications
     category: surveys
-    citations: 350
+    citations: 351
     note: Comprehensive survey of model merging methods, theory, and applications across LLMs, multimodal models, and other settings.
   - title: Symmetry in Neural Network Parameter Spaces
     authors: Bo Zhao et al.
@@ -2541,6 +2543,15 @@ papers:
     code: https://github.com/anadim/weight-space-micromachines
     category: wsp-adding
     note: A coding agent writes small exact modules (a calculator, a mistake detector, image inputs, memory) into weight space and attaches them to a frozen LLM, where they stay off until needed and lift benchmarks, alone or combined with RL.
+  - title: Auto Weight-Space Programming
+    authors: Atharva Naik et al.
+    year: 2026
+    date: '2026-11-13'
+    venue: Blog post (atharva-naik.github.io)
+    url: https://atharva-naik.github.io/blog/awsp/
+    code: https://github.com/atharva-naik/auto-weight-space-programming
+    category: wsp-reading
+    note: A blog series on training a model to read and eventually write its own weights, whose first part fine-tunes Qwen3.5-4B to recognize what its own unseen neurons promote straight from their raw numbers.
   - title: Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?
     authors: Steffen Urban
     year: 2026
